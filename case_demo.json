@@ -1,0 +1,86 @@
+{
+  "_说明": "示例数据，仅演示口径，金额无意义。",
+  "case_name": "某某诉某某人身损害赔偿纠纷",
+  "demo": true,
+  "injury_date": "2024-03-10",
+  "disability_date": "2024-11-20",
+  "victim": {
+    "birth_date": "1969-06-15",
+    "occupation": "个体经营"
+  },
+  "hospital": {
+    "days": 45,
+    "icu_days": 7,
+    "icu_extra_nursing": false,
+    "nasal_feeding": false
+  },
+  "medical": {
+    "paid": 186000,
+    "future": 12000,
+    "deducted": 6000,
+    "insurance_covered": true
+  },
+  "lost_work": {
+    "claim": true,
+    "days": null,
+    "annual_income": null,
+    "direct_evidence": true
+  },
+  "nursing": {
+    "hospital": {
+      "claim": true,
+      "days": null,
+      "amount": null
+    },
+    "after_discharge": {
+      "claim": true,
+      "mode": "long",
+      "years": 5,
+      "days": 0,
+      "dependency": "部分"
+    }
+  },
+  "transport": {
+    "claim": true,
+    "outpatient_visits": 12,
+    "long_distance": 0,
+    "lodging": 0
+  },
+  "nutrition_days": null,
+  "disability_levels": [
+    8,
+    10,
+    10
+  ],
+  "dependents": [
+    {
+      "name": "母亲",
+      "birth_date": "1948-02-01",
+      "supporters": 2,
+      "top_up": true,
+      "annual_income": 24000
+    },
+    {
+      "name": "女儿",
+      "birth_date": "2012-09-01",
+      "supporters": 2
+    }
+  ],
+  "assistive_devices": [],
+  "death": {
+    "occurred": false,
+    "date": null
+  },
+  "appraisal_fee": 0,
+  "mental_distress": null,
+  "liability_ratio": "100%",
+  "standards": {
+    "region": "浙江省宁波市",
+    "year": 2025,
+    "urban_disposable_income": 86088,
+    "urban_consumption": 55546,
+    "private_avg_wage": 85217,
+    "nonprivate_avg_wage": 142105
+  },
+  "medical_arrears": 40000
+}
