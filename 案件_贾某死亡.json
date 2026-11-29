@@ -1,0 +1,84 @@
+{
+  "case_name": "贾某死亡赔偿案（宁波，2025 年度标准）",
+  "injury_date": "2025-03-15",
+  "victim": {
+    "birth_date": "1986-10-03"
+  },
+  "hospital": {
+    "days": 162,
+    "icu_days": 159,
+    "nasal_feeding": false,
+    "icu_extra_nursing": false
+  },
+  "medical": {
+    "paid": 723358.65,
+    "future": 0,
+    "deducted": 0,
+    "insurance_covered": false
+  },
+  "lost_work": {
+    "claim": true,
+    "days": 162,
+    "annual_income": null,
+    "direct_evidence": true
+  },
+  "nursing": {
+    "hospital": {
+      "claim": true,
+      "days": null,
+      "amount": null
+    },
+    "after_discharge": {
+      "claim": false
+    }
+  },
+  "transport": {
+    "claim": true,
+    "outpatient_visits": 0,
+    "long_distance": 0,
+    "lodging": 0
+  },
+  "nutrition_days": null,
+  "disability_levels": [],
+  "dependents": [
+    {
+      "name": "贾兴耀（子）",
+      "birth_date": "2010-11-19",
+      "supporters": 2
+    },
+    {
+      "name": "贾兴婷（女）",
+      "birth_date": "2008-10-01",
+      "supporters": 2
+    },
+    {
+      "name": "苟兴明（父）",
+      "birth_date": "1959-03-21",
+      "supporters": 5,
+      "top_up": false
+    },
+    {
+      "name": "申修萍（母）",
+      "birth_date": "1965-09-06",
+      "supporters": 5,
+      "top_up": false
+    }
+  ],
+  "assistive_devices": [],
+  "death": {
+    "occurred": true,
+    "date": "2025-08-24"
+  },
+  "mental_distress": null,
+  "appraisal_fee": 0,
+  "liability_ratio": 1.0,
+  "standards": {
+    "region": "浙江省宁波市",
+    "year": 2025,
+    "urban_disposable_income": 86088,
+    "urban_consumption": 55546,
+    "private_avg_wage": 85217,
+    "nonprivate_avg_wage": 142105
+  },
+  "medical_arrears": 0
+}
